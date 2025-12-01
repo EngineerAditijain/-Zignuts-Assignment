@@ -1,0 +1,91 @@
+.container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--dark);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: inherit;
+    white-space: nowrap;
+}
+
+.rightSection {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    max-width: 100%;
+}
+
+.userName {
+    display: none;
+    white-space: nowrap;
+    margin: 0;
+    color: white;
+}
+
+/* Tablets & up */
+@media (min-width: 768px) {
+    .userName {
+        display: block;
+    }
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.profileIcon {
+    color: white !important;
+    padding: 4px !important;
+}
+
+.menuIcon {
+    color: white !important;
+}
+
+/* Small devices - adjustments for non-mobile fallback */
+@media (max-width: 600px) and (min-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .rightSection {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .rightSection button {
+        flex: 1;
+    }
+}
+
+/* Very small phones - adjustments for non-mobile fallback */
+@media (max-width: 420px) and (min-width: 600px) {
+    .rightSection {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .rightSection button {
+        width: 100%;
+    }
+
+    .userName {
+        text-align: center;
+    }
+}

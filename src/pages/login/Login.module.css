@@ -1,0 +1,44 @@
+/* Login.module.css */
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--light);
+    width: 100%;
+}
+
+.paper {
+    width: 100%;
+    max-width: 28rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border-radius: 0.5rem;
+}
+
+.title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: var(--dark);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.button {
+    background-color: var(--primary) !important;
+}
+
+.signupText {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.signupLink {
+    color: var(--primary);
+    font-weight: 600;
+}

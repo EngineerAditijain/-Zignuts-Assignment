@@ -1,0 +1,96 @@
+/* Products.module.css */
+
+.parentWrapper {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbarWrapper {
+    width: 100vw;
+    background-color: #000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    height: 80px;
+}
+
+/* MAIN CONTENT */
+.main {
+    margin-top: 80px;
+    /* min-height: calc(100vh - 80px); */
+    /* overflow-x: hidden; */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light);
+    box-sizing: border-box;
+}
+
+/* PAGE TITLE */
+.title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: bold;
+    margin: 1rem 0;
+    text-align: center;
+    flex-shrink: 0;
+    padding: 0 1.5rem;
+    box-sizing: border-box;
+}
+
+/* GRID CONTAINER */
+.gridContainer {
+    flex: 1;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    align-content: start;
+    gap: 24px;
+    padding: 20px 24px;
+    box-sizing: border-box;
+}
+
+/* Makes sure cards adapt safely in rows */
+.gridContainer > * {
+    min-height: 100%;
+}
+
+/* SMALL SCREENS */
+@media (min-width: 640px) {
+    .gridContainer {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+}
+
+/* TABLETS */
+@media (min-width: 768px) {
+    .gridContainer {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        padding: 20px 32px;
+    }
+}
+
+/* LARGE SCREENS */
+@media (min-width: 1024px) {
+    .gridContainer {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        padding: 24px 40px;
+    }
+}
+
+/* PAGINATION */
+.paginationWrapper {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: flex-end; /* move right */
+    align-items: center;
+    background-color: var(--light);
+    flex-shrink: 0;
+}
